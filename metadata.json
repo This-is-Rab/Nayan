@@ -1,0 +1,6 @@
+{
+  "name": "Nayan",
+  "description": "An interactive illuminated particle portrait recreating the expressive almond eyes of a young Bengali woman with natural blinking and gentle gaze animation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
